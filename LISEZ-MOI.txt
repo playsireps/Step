@@ -1,0 +1,1 @@
+Extraire tout le ZIP, puis ouvrir index.html dans un navigateur moderne. Garder le dossier videos à côté. Aucun accès internet nécessaire. Pour un QR code, héberger le dossier entier sur un serveur autorisé. Vérifier les droits de diffusion des vidéos. Les niveaux sont des propositions pédagogiques.
